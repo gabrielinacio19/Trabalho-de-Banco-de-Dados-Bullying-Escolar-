@@ -1,0 +1,41 @@
+{
+  "denuncia": {
+    "id": 1,
+    "descricao": "Aluno sofreu agressão física no pátio da escola.",
+    "anonima": false,
+    "data_denuncia": "2025-05-26T09:00:00Z",
+    "usuario": {
+      "id": 1,
+      "nome": "João Pereira",
+      "email": "joao@email.com",
+      "telefone": "(11) 98888-7777",
+      "sexo": "Masculino",
+      "data_nascimento": "2005-03-20"
+    },
+    "escola": {
+      "id": 1,
+      "nome": "Escola Modelo",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "diretor_responsavel": "Maria Silva"
+    },
+    "tipo_denuncia": "Agressão Física",
+    "atendimento": {
+      "status": "Encerrado",
+      "descricao": "Atendimento inicial com psicóloga.",
+      "data_inicio": "2025-05-26T09:00:00Z",
+      "data_fim": "2025-05-30T11:00:00Z",
+      "profissional": {
+        "nome": "Dra. Paula Menezes",
+        "especialidade": "Psicóloga Escolar",
+        "contato": "paula@instituicao.org"
+      }
+    },
+    "comentarios": [
+      {
+        "data": "2025-05-26T12:30:00Z",
+        "texto": "Comentário de acompanhamento sobre a denúncia."
+      }
+    ]
+  }
+}
